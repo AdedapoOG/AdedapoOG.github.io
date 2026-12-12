@@ -17,34 +17,63 @@
 </script>
 </head>
 <body>
+<div id="loader" aria-hidden="true"><div class="loader-key">🔑</div><div class="loader-text">Unlocking adedapoogunwoolu.com…</div><div class="loader-bar"><span></span></div></div>
+<div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
+<div class="progress"></div><canvas id="particles" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <nav aria-label="Main">
     <a class="brand" href="/"><img class="brand-logo" src="logo.svg" alt="" width="34" height="34">Adedapo Ogunwoolu</a>
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#credentials">Credentials</a>
-      <a href="#beyond-work">Beyond work</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+    <div class="nav-links" id="nav-links">
+      <div class="dropdown">
+        <button class="drop-btn" aria-expanded="false">Projects ▾</button>
+        <div class="drop-menu">
+          <a href="#projects">All projects</a>
+          <a href="https://github.com/AdedapoOG/ISO27001-ISMS-Implementation">ISO/IEC 27001 ISMS</a>
+          <a href="https://github.com/AdedapoOG/SOC-Automation">SOC automation</a>
+          <a href="https://github.com/AdedapoOG/Zenith_Phishing_Lab">Zenith phishing lab</a>
+          <a href="https://github.com/AdedapoOG/Detection-Lab">Detection lab</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="drop-btn" aria-expanded="false">About ▾</button>
+        <div class="drop-menu">
+          <a href="#bring">What I bring</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#beyond-work">Beyond work</a>
+        </div>
+      </div>
       <a href="https://github.com/AdedapoOG">GitHub</a>
       <a href="https://www.linkedin.com/in/adedapo-ogunwoolu/">LinkedIn</a>
+      <button id="matrixBtn" class="drop-btn" type="button">Matrix</button>
     </div>
   </nav>
 </header>
 
 <main id="main">
-  <section class="hero" aria-labelledby="name">
-    <p class="eyebrow">Cybersecurity</p>
+  <section class="hero reveal" aria-labelledby="name">
+    <p class="eyebrow">Cybersecurity · <span id="clock"></span> London</p>
+    <div class="badge-spin" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#circ">GRC · IAM · SOC · ISO 27001 · SECURITY+ · </textPath></text></svg><span>🔑</span></div>
     <h1 id="name">Adedapo <span class="nickname">“Daps”</span> Ogunwoolu</h1>
     <p class="lede">GRC, identity &amp; access, and SOC evidence.</p>
+    <p class="typed-line">Focus: <span id="typed"></span><span class="cursor">|</span></p>
     <p>Cybersecurity professional bringing together accounting and FinTech education, experience in a regulated environment, and hands-on security projects across governance, risk and compliance, identity and access management, and security operations.</p>
     <p>My work includes ISO/IEC 27001 ISMS documentation, risk assessment, SIEM investigation and detection engineering, with a particular interest in IAM — an area where I am continuing to build depth through project work on access control, access reviews and privileged access.</p>
+    <div class="terminal" aria-hidden="true"><div class="term-head"><span></span><span></span><span></span> daps@security:~</div><pre id="term"></pre></div>
+    <div class="stats">
+      <div><strong data-count="5">0</strong><span>Projects</span></div>
+      <div><strong data-count="4">0</strong><span>Certifications</span></div>
+      <div><strong data-count="3">0</strong><span>Focus areas</span></div>
+      <div><strong data-count="2">0</strong><span>Degrees</span></div>
+    </div>
     <p class="actions">
       <a class="button" href="https://github.com/AdedapoOG">View GitHub</a>
       <a class="button secondary" href="https://www.linkedin.com/in/adedapo-ogunwoolu/">Connect on LinkedIn</a>
     </p>
   </section>
 
-  <section aria-labelledby="bring">
+  <section class="reveal" aria-labelledby="bring">
     <h2 id="bring">What I bring</h2>
     <ul class="cards">
       <li><h3>Governance, risk and compliance</h3><p>ISO/IEC 27001 ISMS documentation, risk assessment and treatment, policies, audit readiness and corrective actions.</p></li>
@@ -55,40 +84,57 @@
     </ul>
   </section>
 
-  <section id="projects" aria-labelledby="projects-heading">
+  <section class="reveal" id="projects" aria-labelledby="projects-heading">
     <h2 id="projects-heading">Projects</h2>
 
     <article class="project">
       <h3>ISO/IEC 27001 ISMS — simulated FinTech <span class="tag">In progress</span></h3>
+      <svg class="diagram" viewBox="0 0 320 90"><circle cx="55" cy="45" r="30" fill="none" stroke="#1d4ed8" stroke-width="3"/><text x="55" y="50" text-anchor="middle">Plan</text><path d="M90 45h35" stroke="#8ab4f8" stroke-width="3"/><circle cx="160" cy="45" r="30" fill="none" stroke="#1d4ed8" stroke-width="3"/><text x="160" y="50" text-anchor="middle">Do</text><path d="M195 45h35" stroke="#8ab4f8" stroke-width="3"/><circle cx="265" cy="45" r="30" fill="none" stroke="#1d4ed8" stroke-width="3"/><text x="265" y="50" text-anchor="middle">Check</text></svg>
       <p>ISMS documentation for a simulated 80-user FinTech: organisational scope, information security policy, risk assessment and treatment planning. Annex A mapping and evidence are being completed.</p>
       <p><a href="https://github.com/AdedapoOG/ISO27001-ISMS-Implementation">View on GitHub</a></p>
     </article>
 
     <article class="project">
       <h3>Third-party risk management <span class="tag">In progress</span></h3>
+      <svg class="diagram" viewBox="0 0 320 90"><rect x="10" y="25" width="80" height="40" rx="8" fill="#1d4ed8"/><text x="50" y="50" text-anchor="middle" fill="#fff">Supplier</text><path d="M95 45h35" stroke="#8ab4f8" stroke-width="3"/><rect x="135" y="25" width="80" height="40" rx="8" fill="none" stroke="#1d4ed8" stroke-width="3"/><text x="175" y="50" text-anchor="middle">Tier</text><path d="M220 45h30" stroke="#8ab4f8" stroke-width="3"/><rect x="255" y="25" width="55" height="40" rx="8" fill="#8ab4f8"/><text x="282" y="50" text-anchor="middle">Risk</text></svg>
       <p>Simulated supplier-risk project: supplier inventory and tiering, security questionnaires, evidence review, residual-risk decisions, remediation tracking and management reporting, mapped to ISO/IEC 27001 Annex A 5.19–5.23 and NIST CSF 2.0 GV.SC.</p>
     </article>
 
     <article class="project">
       <h3>SOC automation and incident investigation</h3>
+      <svg class="diagram" viewBox="0 0 320 90"><rect x="8" y="28" width="62" height="34" rx="8" fill="#1d4ed8"/><text x="39" y="50" text-anchor="middle" fill="#fff">Logs</text><path d="M74 45h28" stroke="#8ab4f8" stroke-width="3"/><rect x="106" y="28" width="70" height="34" rx="8" fill="none" stroke="#1d4ed8" stroke-width="3"/><text x="141" y="50" text-anchor="middle">SIEM</text><path d="M180 45h28" stroke="#8ab4f8" stroke-width="3"/><rect x="212" y="28" width="48" height="34" rx="8" fill="#f59e0b"/><text x="236" y="50" text-anchor="middle">Alert</text><text x="292" y="52" text-anchor="middle">✓</text></svg>
       <p>Home-lab investigations using SIEM and endpoint telemetry, documenting analyst decisions, evidence, scripts and response actions for scenarios including brute-force authentication and suspicious PowerShell activity.</p>
       <p><a href="https://github.com/AdedapoOG/SOC-Automation">View on GitHub</a></p>
     </article>
 
     <article class="project">
       <h3>Zenith phishing incident investigation</h3>
+      <svg class="diagram" viewBox="0 0 320 90"><rect x="15" y="20" width="90" height="52" rx="8" fill="none" stroke="#1d4ed8" stroke-width="3"/><path d="M15 28l45 28 45-28" fill="none" stroke="#8ab4f8" stroke-width="3"/><path d="M112 45h38" stroke="#8ab4f8" stroke-width="3"/><circle cx="190" cy="38" r="22" fill="none" stroke="#f43f5e" stroke-width="4"/><path d="M206 54l24 24" stroke="#f43f5e" stroke-width="5"/><text x="268" y="50">IOCs</text></svg>
       <p>Simulated end-to-end phishing investigation: email header analysis, IOC extraction, inbox forwarding-rule persistence, Splunk log review, MITRE ATT&amp;CK mapping and incident reporting.</p>
       <p><a href="https://github.com/AdedapoOG/Zenith_Phishing_Lab">View on GitHub</a></p>
     </article>
 
     <article class="project">
       <h3>Vulnerability assessment lab</h3>
+          <svg class="diagram" viewBox="0 0 320 90" role="img" aria-label="Vulnerability scan diagram"><rect x="15" y="25" width="80" height="42" rx="8" fill="#1d4ed8"/><text x="55" y="50" text-anchor="middle" fill="#fff">Target</text><path d="M100 45h40" stroke="#8ab4f8" stroke-width="3"/><text x="160" y="38">Nmap</text><text x="160" y="60">Nikto</text><path d="M215 45h35" stroke="#8ab4f8" stroke-width="3"/><rect x="255" y="25" width="55" height="42" rx="8" fill="none" stroke="#f59e0b" stroke-width="3"/><text x="282" y="50" text-anchor="middle">Fix</text></svg>
       <p>Assessment of a deliberately vulnerable Metasploitable 2 environment using Nmap, Nikto and service-specific testing, documenting findings, impact and remediation recommendations.</p>
       <p><a href="https://github.com/AdedapoOG/Detection-Lab">View on GitHub</a></p>
     </article>
   </section>
 
-  <section id="credentials" aria-labelledby="credentials-heading">
+  
+  <section class="reveal" id="timeline" aria-labelledby="timeline-heading">
+    <h2 id="timeline-heading">Timeline</h2>
+    <div class="timeline">
+      <div class="t-item"><span class="t-dot"></span><time>2018</time><h3>BSc Accounting</h3><p>University of Lagos. Audit and controls foundation.</p></div>
+      <div class="t-item"><span class="t-dot"></span><time>2023</time><h3>MSc Financial Technology</h3><p>Teesside University, with a Certificate of Credit in Cybersecurity. Google Cybersecurity Certificate completed the same year.</p></div>
+      <div class="t-item"><span class="t-dot"></span><time>2024</time><h3>CompTIA Security+</h3><p>Zenith phishing investigation project: headers, indicators, containment recommendations.</p></div>
+      <div class="t-item"><span class="t-dot"></span><time>2026</time><h3>ISO/IEC 27001 Foundation (PECB)</h3><p>ISMS portfolio project for a simulated FinTech, TPRM project in progress, personal site launched.</p></div>
+      <div class="t-item"><span class="t-dot"></span><time>Now</time><h3>Building evidence</h3><p>GRC, identity &amp; access and SOC projects, documented in public on GitHub.</p></div>
+    </div>
+  </section>
+
+  <section class="reveal" id="credentials" aria-labelledby="credentials-heading">
     <h2 id="credentials-heading">Certifications and education</h2>
     <div class="columns">
       <div>
@@ -110,15 +156,15 @@
       </div>
     </div>
     <h3>Tools and technologies</h3>
-    <p>Splunk · Microsoft Sentinel · ELK · Microsoft Defender XDR · Active Directory · Windows · Linux · Python · PowerShell · Bash · Wireshark · Zeek · Snort/Suricata · Sysmon · MITRE ATT&amp;CK</p>
+    <p><span class="marquee"><span>Splunk · Microsoft Sentinel · ELK · Microsoft Defender XDR · Active Directory · Windows · Linux · Python · PowerShell · Bash · Wireshark · Zeek · Snort/Suricata · Sysmon · MITRE ATT&amp;CK · </span><span>Splunk · Microsoft Sentinel · ELK · Microsoft Defender XDR · Active Directory · Windows · Linux · Python · PowerShell · Bash · Wireshark · Zeek · Snort/Suricata · Sysmon · MITRE ATT&amp;CK · </span></span></p>
   </section>
 
-  <section id="beyond-work" aria-labelledby="beyond-heading">
+  <section class="reveal" id="beyond-work" aria-labelledby="beyond-heading">
     <h2 id="beyond-heading">Beyond work</h2>
     <p>Music is a core part of my life. I play keyboard, practise ear training and gospel progressions, and favour melody-driven soul and neo-soul. I also enjoy tennis, personal style, gadgets, travel and long-horizon planning.</p>
   </section>
 
-  <section aria-labelledby="contact-heading">
+  <section class="reveal" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Contact</h2>
     <p>The best ways to reach me are <a href="https://www.linkedin.com/in/adedapo-ogunwoolu/">LinkedIn</a> and <a href="https://github.com/AdedapoOG">GitHub</a>.</p>
   </section>
@@ -127,5 +173,7 @@
 <footer>
   <p>© 2026 Adedapo Ogunwoolu · <a href="https://github.com/AdedapoOG">GitHub</a> · <a href="https://www.linkedin.com/in/adedapo-ogunwoolu/">LinkedIn</a></p>
 </footer>
+<script src="script.js" defer></script>
+<button id="toTop" aria-label="Back to top">↑</button>
 </body>
 </html>
