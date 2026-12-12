@@ -173,3 +173,17 @@ body.matrix .site-header{background:rgba(0,0,0,.85)}
 .gallery figcaption{padding:.65rem .85rem;color:var(--muted);font-size:.92rem}
 .repo-shot{width:min(100%,34rem);border-radius:.8rem;border:1px solid var(--border);display:block;margin:.6rem 0;transition:transform .35s ease,box-shadow .35s ease}
 .repo-shot:hover{transform:scale(1.015);box-shadow:0 18px 38px rgba(29,78,216,.22)}
+
+/* Calm-down overrides */
+body{animation:none;background:var(--bg)}
+.orb,#particles,.trail,.confetti,.badge-spin{display:none!important}
+.brand-logo,.tag,.t-dot{animation:none}
+.hero h1:hover{animation:none}
+.project:hover,.gallery figure:hover,.gallery figure:hover img,.repo-shot:hover{transform:none}
+.marquee{display:block;white-space:normal;mask-image:none}
+.marquee span{animation:none}
+.marquee span+span{display:none}
+/* Keep white labels readable on blue diagram boxes */
+.diagram text[fill="#fff"]{fill:#fff}
+/* Dark labels on light blue and amber boxes */
+.diagram rect[fill="#8ab4f8"]+text,.diagram rect[fill="#f59e0b"]+text{fill:#111214}
