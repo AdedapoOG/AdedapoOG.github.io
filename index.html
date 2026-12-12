@@ -110,6 +110,17 @@
       <img class="repo-shot" src="https://opengraph.githubassets.com/1/AdedapoOG/Zenith_Phishing_Lab" alt="Zenith phishing incident investigation GitHub repository preview" loading="lazy">
       <svg class="diagram" viewBox="0 0 320 90"><rect x="15" y="20" width="90" height="52" rx="8" fill="none" stroke="#1d4ed8" stroke-width="3"/><path d="M15 28l45 28 45-28" fill="none" stroke="#8ab4f8" stroke-width="3"/><path d="M112 45h38" stroke="#8ab4f8" stroke-width="3"/><circle cx="190" cy="38" r="22" fill="none" stroke="#f43f5e" stroke-width="4"/><path d="M206 54l24 24" stroke="#f43f5e" stroke-width="5"/><text x="268" y="50">IOCs</text></svg>
       <p>Simulated end-to-end phishing investigation: email header analysis, IOC extraction, inbox forwarding-rule persistence, Splunk log review, MITRE ATT&amp;CK mapping and incident reporting.</p>
+      <details class="case">
+<summary>Play the case timeline (simulated)</summary>
+<ol>
+<li style="--n:0"><small>1 Apr 2025, 09:42 UTC</small><h4>A password reset email arrives</h4><p>“Urgent: Reset Your Password Now”, shown as from IT Support at it-support@zenithsolutions.co.uk.</p><span class="tag">T1566.002 Spearphishing Link</span></li>
+<li style="--n:1"><small>Header analysis</small><h4>The sender is spoofed</h4><p>SPF failed: 185.220.101.12 is not a permitted sender for the domain.</p></li>
+<li style="--n:2"><small>Indicators</small><h4>Lookalike domains identified</h4><p>zenith-it-reset[.]support and mail-zenith-support[.]com.</p></li>
+<li style="--n:3"><small>1 Apr 2025, 11:32 UTC</small><h4>Mail starts leaving</h4><p>About 1 hour 50 minutes after the email, a rule on jdoe’s mailbox forwards messages with “invoice” or “login” in the subject to an outside address.</p><span class="tag">T1114.003 Email Forwarding Rule</span></li>
+<li style="--n:4"><small>Same rule set</small><h4>Warnings are hidden</h4><p>A second rule deletes messages from security@zenithsolutions.co.uk.</p><span class="tag">T1564.008 Email Hiding Rules</span></li>
+<li style="--n:5"><small>Response</small><h4>Recommended containment</h4><p>Remove both rules, reset the password, revoke sessions and block the malicious domains and IP address.</p></li>
+</ol>
+</details>
       <p><a href="https://github.com/AdedapoOG/Zenith_Phishing_Lab">View on GitHub</a></p>
     </article>
 

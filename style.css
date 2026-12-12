@@ -187,3 +187,13 @@ body{animation:none;background:var(--bg)}
 .diagram text[fill="#fff"]{fill:#fff}
 /* Dark labels on light blue and amber boxes */
 .diagram rect[fill="#8ab4f8"]+text,.diagram rect[fill="#f59e0b"]+text{fill:#111214}
+
+/* Zenith case timeline */
+.case summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.case ol{list-style:none;margin:1rem 0;padding:0 0 0 1.1rem;border-left:3px solid var(--accent)}
+.case li{padding-bottom:1rem}
+.case[open] li{animation:rise .6s calc(var(--n) * .7s) ease both}
+.case h4{margin:.1rem 0}
+.case p{margin:.2rem 0;overflow-wrap:anywhere}
+.case small{color:var(--muted)}
+.case .tag{margin-left:0;text-transform:none}
