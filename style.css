@@ -1,10 +1,10 @@
 :root{
   --bg:#f7f7f8; --surface:#ffffff; --text:#1d1f22; --muted:#5a5f66;
-  --accent:#2b2f36; --accent-contrast:#ffffff; --border:#d9dbde;
+  --accent:#1d4ed8; --accent-contrast:#ffffff; --border:#d9dbde;
 }
 @media (prefers-color-scheme:dark){
   :root{ --bg:#111214; --surface:#1a1c1f; --text:#eceef0; --muted:#a7adb5;
-    --accent:#c9ced6; --accent-contrast:#14161a; --border:#2c2f34; }
+    --accent:#8ab4f8; --accent-contrast:#0b1e42; --border:#2c2f34; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -29,7 +29,7 @@ section:last-child{border-bottom:none}
 h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.12;margin:0 0 .6rem;font-weight:600}
 .nickname{color:var(--accent)}
 .lede{font-size:1.3rem;color:var(--muted);margin:0 0 1.4rem}
-h2{font-family:Georgia,"Times New Roman",serif;font-size:1.7rem;font-weight:600;margin:0 0 1.2rem}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.7rem;font-weight:600;margin:0 0 1.2rem;color:var(--accent)}
 h3{font-size:1.08rem;margin:0 0 .4rem}
 p{margin:.6rem 0;max-width:44rem}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
