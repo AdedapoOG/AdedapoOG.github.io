@@ -197,3 +197,6 @@ body{animation:none;background:var(--bg)}
 .case p{margin:.2rem 0;overflow-wrap:anywhere}
 .case small{color:var(--muted)}
 .case .tag{margin-left:0;text-transform:none}
+
+/* Mobile stats 2x2 */
+@media (max-width:640px){.stats{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}}
