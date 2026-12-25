@@ -54,7 +54,7 @@ class Scene {
   constructor(el, back) {
     Object.assign(this, { el, back, pin: $('.pin', el), hole: $('.hole', el), eye: $('.eye', el), pupil: $('.pupil', el), beam: $('.beam', el), lines: $$('.through span', el), turn: 0, shut: 0, wide: 0, on: true, p: 0, goal: 0, x: 0, y: 0, s: 1, open: 1, full: 0 });
   }
-  home() { return small.matches ? (this.back ? { x: W * .74, y: H * .19, s: Math.min(W * .0027, H * .0013) } : { x: W * .72, y: H * .2, s: Math.min(W * .0033, H * .00165) }) : { x: W * .81, y: H * .3, s: H * .0032 }; }
+  home() { return small.matches ? (this.back ? { x: W * .74, y: H * .19, s: Math.min(W * .0027, H * .0013) } : { x: W * .8, y: H * .15, s: Math.min(W * .0019, H * .00095) }) : { x: W * .81, y: H * .3, s: H * .0032 }; }
   /* Scrolling sets where the scene should be; it glides there */
   draw(snap) {
     const r = this.el.getBoundingClientRect(); this.on = r.bottom > 0 && r.top < H; this.near = r.top < H * .3;

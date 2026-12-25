@@ -52,7 +52,7 @@ h3{font-size:var(--t-h3);font-weight:600;letter-spacing:-.025em;line-height:1.04
 h1,.end h2{font-size:min(11.2vw,23.5vh,232px)}
 .scene .lead{max-width:26em;margin-top:clamp(20px,3.4vh,40px)}.scene .lead b{font-weight:500;color:var(--sky)}
 .recruiter{font-family:var(--mono);color:var(--sky);font-size:clamp(12.5px,1vw,15px);letter-spacing:.02em;line-height:1.7;margin-top:18px;display:flex;flex-wrap:wrap;gap:2px 20px;max-width:56em}
-.recruiter span{white-space:nowrap}
+.recruiter span{white-space:normal;overflow-wrap:break-word;max-width:100%}
 .hero-acts{margin-top:16px;align-items:center}
 .hero-acts .big{min-height:52px;padding:0 26px;font-size:17px}
 .hero-case{display:inline-flex;align-items:center;font-weight:500}
@@ -240,7 +240,9 @@ noscript h3{margin-top:var(--s1)}noscript p{max-width:29em}
   :root{--t-body:17px}
   :root{--t-h2:clamp(42px,13.2vw,104px);--t-mid:clamp(44px,13vw,72px);--t-h3:29px;--sec:116px;--s2:36px;--s3:52px}
   .grid{display:block}.head .lead{margin-top:var(--s1)}
-  h1,.end h2{font-size:min(19vw,13.4vh)}.scene-copy{width:auto;right:var(--pad)}
+  h1,.end h2{font-size:min(19vw,13.4vh)}.scene-copy{width:auto;right:var(--pad);z-index:2}
+  .through{z-index:3}
+  .recruiter{flex-direction:column;gap:2px;font-size:11.5px;letter-spacing:0;line-height:1.65;max-width:100%}
   .through{font-size:min(14.5vw,11vh)}.through span:nth-child(4){font-size:.42em}
   #email .grid{display:flex;flex-direction:column}#email .left{display:contents}
   .letter{position:relative;top:auto;border-radius:26px;margin-top:var(--s2);order:1;padding:28px 22px}.clues{order:2}#showClues{order:3;align-self:flex-start}
