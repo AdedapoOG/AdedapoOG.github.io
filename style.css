@@ -127,6 +127,15 @@ h1,.end h2{font-size:min(11.2vw,23.5vh,232px)}
 .count div{--n:0;color:color-mix(in srgb,var(--blue) calc(var(--n)*var(--warm,17%)),var(--line));transition:transform .7s var(--ease),color .5s}.login.done .count div{color:inherit}.count i{display:block;height:.74em}
 .login.done,.login.done .count,.login.done .src,.login.done .src a,.login.done .rule{color:#fff}
 .login.done .rule code{background:var(--bg);color:#fff}.login.done .big{background:#fff;color:var(--blue)}
+.guess-form{margin-top:var(--s2);max-width:560px}
+.guess-form label{display:block;font-family:var(--mono);font-size:14px;letter-spacing:.04em;color:var(--sky);margin-bottom:12px}
+.guess-row{display:flex;flex-wrap:wrap;gap:10px}
+.guess-row input{flex:1 1 200px;min-width:0;min-height:56px;padding:0 24px;border-radius:32px;border:1px solid var(--line);background:var(--sf);color:var(--ink);font:inherit;font-size:17px}
+.guess-row input::placeholder{color:var(--sub)}
+.guess-row input:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.guess-row .big{margin-top:0;min-height:56px;padding:0 28px}
+.guess-note{margin-top:14px;font-size:15px;line-height:1.45;color:var(--sub);max-width:34em}
+.login [hidden]{display:none!important}
 
 /* The suppliers */
 .supply,.record,.do{background:var(--light);color:var(--l-ink)}
@@ -230,7 +239,7 @@ h1,.end h2{font-size:min(11.2vw,23.5vh,232px)}
 
 /* Scripts blocked: everything still reads */
 html:not(.js) :is(.scene,.clock){height:auto}html:not(.js) .scene .pin{height:72vh;min-height:560px;max-height:760px}html:not(.js) .clock .pin{height:auto;gap:var(--s3)}
-html:not(.js) :is(.layer,.through,.tabs,.ask,#guess,#showClues,#turn,#ear,.court .acts,.loupe,.key,.count){display:none}
+html:not(.js) :is(.layer,.through,.tabs,.ask,#guessForm,#guessReset,#showClues,#turn,#ear,.court .acts,.loupe,.key,.count){display:none}
 html:not(.js) .clues li{grid-template-rows:auto 1fr}html:not(.js) .clues span{visibility:visible}
 html:not(.js) .moments{gap:20px}html:not(.js) .moments .lead{grid-area:auto;opacity:1;visibility:visible;transform:none}
 html:not(.js) .ports .open b{color:var(--sky)}html:not(.js) :is(.piano,.cut,.yours,.hold){display:none}html:not(.js) .keys{padding-bottom:var(--sec)}

@@ -261,18 +261,28 @@ $$('.spot').forEach(b => { b.addEventListener('focus', () => { if (b.matches(':f
 addEventListener('resize', () => { if (lens.on) { expose(); if (small.matches && lens.full) lens.full = lens.on = false; look2(); } });
 
 /* The login: his rule really does fire at five */
-const login = $('#login'), num = $('#num'), caught = $('#caught'), guess = $('#guess'), first = caught.textContent; let tries = 0;
-const tried = ['123456', 'password', 'qwerty', 'admin', 'letmein'], togo = ['', 'One more', 'Two more', 'Three more', 'Four more'];
+const login = $('#login'), num = $('#num'), caught = $('#caught'), guessForm = $('#guessForm'), guessInput = $('#guessInput'), guessReset = $('#guessReset'), first = caught.textContent; let tries = 0;
+const togo = ['', 'One more', 'Two more', 'Three more', 'Four more'];
 const roll = () => { num.style.transform = `translateY(${-tries * 100 / 6}%)`; num.style.setProperty('--n', tries); };
-guess.addEventListener('click', () => {
-  if (tries >= 5) { tries = 0; roll(); login.classList.remove('done'); login.dataset.tone = 'dark'; caught.textContent = first; guess.textContent = 'Guess a password'; tone(); return; }
+guessForm.addEventListener('submit', e => {
+  e.preventDefault();
+  const guess = guessInput.value.trim();
+  if (!guess || tries >= 5) return;
   tries++; roll(); buzz(tries === 5 ? [20, 40, 30] : 10);
-  guess.textContent = tries < 5 ? 'Guess again' : 'Start over';
-  if (tries < 5) caught.textContent = `You tried “${tried[tries - 1]}”. Wrong. ${togo[5 - tries]} and my rule notices.`;
+  guessInput.value = '';
+  if (tries < 5) { caught.textContent = `You tried “${guess}”. Wrong. ${togo[5 - tries]} and my rule notices.`; guessInput.focus(); }
   else {
     login.classList.add('done'); login.dataset.tone = 'blue'; tone();
-    caught.innerHTML = '<b>You tried “letmein”. Caught.</b> Next I check whether any guess worked. If not, I keep watching. If one did, I escalate, reset the account and block the address.';
+    const b = document.createElement('b');
+    b.textContent = `You tried “${guess}”. Caught.`;
+    caught.replaceChildren(b, document.createTextNode(' Next I check whether any guess worked. If not, I keep watching. If one did, I escalate, reset the account and block the address.'));
+    guessForm.hidden = true; guessReset.hidden = false; guessReset.focus();
   }
+});
+guessReset.addEventListener('click', () => {
+  tries = 0; roll(); login.classList.remove('done'); login.dataset.tone = 'dark'; tone();
+  caught.textContent = first; guessInput.value = '';
+  guessReset.hidden = true; guessForm.hidden = false; guessInput.focus();
 });
 
 /* The suppliers */
