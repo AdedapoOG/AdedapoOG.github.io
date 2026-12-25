@@ -51,6 +51,11 @@ h3{font-size:var(--t-h3);font-weight:600;letter-spacing:-.025em;line-height:1.04
 .scene-copy{position:absolute;left:var(--pad);bottom:clamp(28px,6.5vh,76px);width:min(62vw,1160px)}
 h1,.end h2{font-size:min(11.2vw,23.5vh,232px)}
 .scene .lead{max-width:26em;margin-top:clamp(20px,3.4vh,40px)}.scene .lead b{font-weight:500;color:var(--sky)}
+.recruiter{font-family:var(--mono);color:var(--sky);font-size:clamp(12.5px,1vw,15px);letter-spacing:.02em;line-height:1.7;margin-top:18px;display:flex;flex-wrap:wrap;gap:2px 20px;max-width:56em}
+.recruiter span{white-space:nowrap}
+.hero-acts{margin-top:16px;align-items:center}
+.hero-acts .big{min-height:52px;padding:0 26px;font-size:17px}
+.hero-case{display:inline-flex;align-items:center;font-weight:500}
 .through{position:absolute;inset:0;padding-inline:var(--pad);display:flex;flex-direction:column;justify-content:center;color:#fff;font-weight:600;letter-spacing:-.034em;line-height:1;font-size:min(8.4vw,14vh,150px);pointer-events:none}
 .through span{opacity:0;transform:translateY(.35em)}.through span.in{opacity:1;transform:none;transition:opacity .45s,transform .8s var(--ease)}
 .through span:nth-child(4){font-size:.34em;letter-spacing:-.02em;line-height:1.25;margin-top:1.1em;font-weight:500}
@@ -270,6 +275,7 @@ noscript h3{margin-top:var(--s1)}noscript p{max-width:29em}
   .court{padding-block:44px 96px}.court .acts{margin-top:12px}.court .lead{min-height:3em}
   h1{font-size:17.5vh}.end h2{font-size:15.5vh}.scene .lead{margin-top:14px;font-size:17px}.scene-copy{bottom:22px}
   .acts{margin-top:16px}.acts .big{min-height:48px;flex:none;padding:0 26px;font-size:17px}.links{margin-top:4px}
+  .recruiter{display:none}.hero-acts{margin-top:12px}
   .clock .pin{padding-block:52px 22px}.clock .grid{display:grid}.clock h2{font-size:40px}.moments{margin:0}.moments .lead{font-size:16px}
   .time{font-size:min(33.4vw,52vh)}.time span{display:inline}.time i{display:inline;height:auto}.time i:nth-child(2){display:inline-block}
 }
