@@ -240,7 +240,13 @@ noscript h3{margin-top:var(--s1)}noscript p{max-width:29em}
   :root{--t-body:17px}
   :root{--t-h2:clamp(42px,13.2vw,104px);--t-mid:clamp(44px,13vw,72px);--t-h3:29px;--sec:116px;--s2:36px;--s3:52px}
   .grid{display:block}.head .lead{margin-top:var(--s1)}
-  h1,.end h2{font-size:min(19vw,13.4vh)}.scene-copy{width:auto;right:var(--pad);z-index:2}
+  h1{font-size:min(17vw,12vh)}.end h2{font-size:min(19vw,13.4vh)}.scene-copy{width:auto;right:var(--pad);z-index:2}
+  /* Hero copy lives below the fixed nav: logo and Cases/Record/Contact never sit on the headline */
+  #hero .scene-copy{top:calc(88px + env(safe-area-inset-top));display:flex;flex-direction:column;justify-content:flex-end}
+  #hero .lead{font-size:17px;margin-top:16px}
+  #hero .recruiter{margin-top:12px}
+  #hero .hero-acts{margin-top:12px}
+  #hero .hero-acts .big{min-height:48px}
   .through{z-index:3}
   .recruiter{flex-direction:column;gap:2px;font-size:11.5px;letter-spacing:0;line-height:1.65;max-width:100%}
   .through{font-size:min(14.5vw,11vh)}.through span:nth-child(4){font-size:.42em}
@@ -276,6 +282,7 @@ noscript h3{margin-top:var(--s1)}noscript p{max-width:29em}
 @media(max-height:500px) and (min-width:560px){
   .court{padding-block:44px 96px}.court .acts{margin-top:12px}.court .lead{min-height:3em}
   h1{font-size:17.5vh}.end h2{font-size:15.5vh}.scene .lead{margin-top:14px;font-size:17px}.scene-copy{bottom:22px}
+  #hero .scene-copy{top:auto;display:block}
   .acts{margin-top:16px}.acts .big{min-height:48px;flex:none;padding:0 26px;font-size:17px}.links{margin-top:4px}
   .recruiter{display:none}.hero-acts{margin-top:12px}
   .clock .pin{padding-block:52px 22px}.clock .grid{display:grid}.clock h2{font-size:40px}.moments{margin:0}.moments .lead{font-size:16px}

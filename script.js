@@ -52,7 +52,7 @@ let W, H, target = null, look = { x: 0, y: 0 }, blink = 1;
 const dawn = calm || scrollY > 40 ? { eye: 1, beam: 1, from: 0 } : { eye: 0, beam: 0, from: null };
 class Scene {
   constructor(el, back) {
-    Object.assign(this, { el, back, pin: $('.pin', el), hole: $('.hole', el), eye: $('.eye', el), pupil: $('.pupil', el), beam: $('.beam', el), lines: $$('.through span', el), turn: 0, shut: 0, wide: 0, on: true, p: 0, goal: 0, x: 0, y: 0, s: 1, open: 1, full: 0 });
+    Object.assign(this, { el, back, pin: $('.pin', el), hole: $('.hole', el), eye: $('.eye', el), pupil: $('.pupil', el), beam: $('.beam', el), copy: $('.scene-copy', el), lines: $$('.through span', el), turn: 0, shut: 0, wide: 0, on: true, p: 0, goal: 0, x: 0, y: 0, s: 1, open: 1, full: 0 });
   }
   home() { return small.matches ? (this.back ? { x: W * .74, y: H * .19, s: Math.min(W * .0027, H * .0013) } : { x: W * .8, y: H * .15, s: Math.min(W * .0019, H * .00095) }) : { x: W * .81, y: H * .3, s: H * .0032 }; }
   /* Scrolling sets where the scene should be; it glides there */
@@ -69,6 +69,13 @@ class Scene {
     this.hole.setAttribute('transform', `translate(${this.x} ${this.y}) rotate(${this.turn}) scale(${this.s})`);
     this.open = this.back ? clamp((p - .84) / .1) : dawn.eye * (1 - clamp(p / .16));
     this.beam.style.opacity = this.back ? clamp((p - .86) / .12) : dawn.beam * (1 - clamp(p / .14));
+    /* Hero copy leaves before the through-lines arrive: two text layers never share the screen */
+    if (!this.back && this.copy) {
+      const o = 1 - clamp((p - .4) / .13);
+      this.copy.style.opacity = o;
+      this.copy.style.visibility = o <= 0 ? 'hidden' : 'visible';
+      this.copy.style.pointerEvents = o < .5 ? 'none' : '';
+    }
     this.lines.forEach((l, i) => l.classList.toggle('in', this.back ? this.near && p < .42 : p > .56 + i * .07));
     this.watch();
   }
