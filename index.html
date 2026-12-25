@@ -29,14 +29,14 @@
 </head>
 <body>
 <svg width="0" height="0" class="defs" aria-hidden="true"><defs><path id="kh" d="M-20 34 L-37 134 Q-39 148 -25 148 L25 148 Q39 148 37 134 L20 34 A40 40 0 1 0 -20 34Z"/></defs></svg>
-<a class="skip" href="#email">Skip to the cases</a>
+<a class="skip" href="#login">Skip to the cases</a>
 
 <header class="nav" id="nav">
   <a href="#top" class="brand" aria-label="Adedapo Ogunwoolu, back to top">
     <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 86 50 14l32 72" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><g class="bk"><circle cx="50" cy="56" r="11"/><path d="M46 62h8l3 22H43z"/></g></svg>
     <span>Adedapo Ogunwoolu</span>
   </a>
-  <nav aria-label="Main"><a href="#email">Cases</a><a href="#record">Record</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#login">Cases</a><a href="#record">Record</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main id="top">
@@ -49,7 +49,20 @@
       <p class="lead rise">I’m Adedapo <b>“Daps”</b> Ogunwoolu. I work in cybersecurity: who gets access, on what evidence, and what to do when it goes wrong.</p>
     </div>
     <svg class="layer" aria-hidden="true"><g class="hole"><use href="#kh"/><g class="eye"><g class="pupil"><circle r="14"/></g><path class="glad" d="M-18 -3Q0 21 18 -3"/></g></g></svg>
-    <p class="through"><span>An email.</span> <span>A login.</span> <span>Four suppliers.</span> <span>You decide first. Then see what I decided.</span></p>
+    <p class="through"><span>A login.</span> <span>An email.</span> <span>Four suppliers.</span> <span>You decide first. Then see what I decided.</span></p>
+  </div>
+</section>
+
+<section class="case login" id="login" data-tone="dark">
+  <div class="grid">
+    <div class="left">
+      <h2>A login wants&nbsp;in.</h2>
+      <p class="lead" id="caught" aria-live="polite">Go on, guess the password. I&nbsp;wrote a rule that’s counting.</p>
+      <button class="big" id="guess" type="button">Guess a password</button>
+      <p class="rule"><span>My rule</span><code>where failed_attempts &gt;= 5</code></p>
+      <p class="src">SOC Automation — my strongest project, built in a home lab. <a href="https://github.com/AdedapoOG/SOC-Automation">See the rules and playbooks on GitHub</a></p>
+    </div>
+    <div class="right count" aria-hidden="true"><div id="num"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></div></div>
   </div>
 </section>
 
@@ -99,19 +112,6 @@
   </div>
 </section>
 
-<section class="case login" id="login" data-tone="dark">
-  <div class="grid">
-    <div class="left">
-      <h2>A login wants&nbsp;in.</h2>
-      <p class="lead" id="caught" aria-live="polite">Go on, guess the password. I&nbsp;wrote a rule that’s counting.</p>
-      <button class="big" id="guess" type="button">Guess a password</button>
-      <p class="rule"><span>My rule</span><code>where failed_attempts &gt;= 5</code></p>
-      <p class="src">Home lab. <a href="https://github.com/AdedapoOG/SOC-Automation">See the rules and playbooks on GitHub</a></p>
-    </div>
-    <div class="right count" aria-hidden="true"><div id="num"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></div></div>
-  </div>
-</section>
-
 <section class="case supply" id="suppliers" data-tone="light">
   <div class="grid">
     <div class="left">
@@ -142,7 +142,7 @@
 <section class="case knock" id="knock" data-tone="dark">
   <div class="grid head">
     <h2>Now I’m the one&nbsp;knocking.</h2>
-    <p class="lead">A practice machine, built to be broken into. I tried eight of its doors, then wrote down how to lock them. The blue ones let me&nbsp;in.</p>
+    <p class="lead">A practice machine, built to be broken into. I tried eight of its doors, then wrote down how to lock them. Eight doors. Six let me in, one partly, one held.</p>
   </div>
   <div class="wrap">
     <ul class="ports">
@@ -189,7 +189,7 @@
     <div class="proof">
       <div class="rise"><h3>Certifications</h3><ul><li>CompTIA Security+</li><li>ISO/IEC 27001 Foundation, PECB</li><li>Google Cybersecurity Professional Certificate</li><li>Certificate of Credit in Cybersecurity, Teesside&nbsp;University</li></ul></div>
       <div class="rise"><h3>Experience</h3><ul><li>Work in a regulated environment</li><li>Incident reporting and auditable records</li><li>Sensitive information under GDPR</li></ul></div>
-      <div class="rise"><h3>Tools</h3><ul><li>Splunk, ELK, Defender&nbsp;XDR</li><li>Active Directory, Windows, Linux</li><li>Python, PowerShell</li><li>Zeek, Snort, Suricata, Sysmon</li><li>MITRE ATT&amp;CK</li></ul></div>
+      <div class="rise"><h3>Tools</h3><ul><li>Splunk, Defender&nbsp;XDR</li><li>Windows, Linux</li><li>Python, PowerShell</li><li>Nmap, Nikto, Sysmon</li><li>MITRE ATT&amp;CK</li></ul></div>
     </div>
   </div>
 </section>
@@ -226,14 +226,13 @@
     <div class="flood" aria-hidden="true"></div>
     <div class="scene-copy">
       <h2 aria-live="polite">Now I’d like&nbsp;in.</h2>
-      <p class="lead">If your team needs someone careful at the door, you know where to find me.</p>
+      <p class="lead">That’s how I decide who gets in. If your team needs someone careful at the door, you know where to find me.</p>
       <div class="acts"><a class="big" href="mailto:adedapo.og@yahoo.com">Email me</a><a class="big soft" href="https://adedapoogunwoolu.com/Adedapo_Ogunwoolu_CV_public.pdf">Download CV</a></div>
       <p class="links"><a href="https://www.linkedin.com/in/adedapo-ogunwoolu/">LinkedIn</a><a href="https://github.com/AdedapoOG">GitHub</a></p>
     </div>
     <svg class="layer" aria-hidden="true"><g class="hole"><use href="#kh"/><g class="eye"><g class="pupil"><circle r="14"/></g><path class="glad" d="M-18 -3Q0 21 18 -3"/></g></g></svg>
     <p class="hold" id="hold">You hold the&nbsp;key.</p>
     <button class="yours" id="yours" type="button" aria-label="Use the key to let him in"><svg viewBox="0 0 300 90" aria-hidden="true"><g class="shaft"><path class="body" d="M72 15H100V24.500H225V65.500H208L198 45H187L177 65.500H163L158 55.500H148L143 65.500H133L125 48H114L106 65.500H100V75H72Z"/><path class="last" d="M225 24.500H274L297 46L281 65.500H260L252 51H244L236 65.500H225"/></g><circle class="body" cx="45" cy="45" r="45"/><use href="#kh" class="slot" transform="translate(45 36) scale(.19)"/></svg></button>
-    <p class="through"><span>That’s how I decide who gets&nbsp;in.</span></p>
   </div>
 </section>
 </main>
