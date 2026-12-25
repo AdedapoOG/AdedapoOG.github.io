@@ -130,18 +130,7 @@ function tone() {
   nav.classList.toggle('blue', !!at && (sc ? sc.full > .84 && !sc.el.classList.contains('let') : at.dataset.tone === 'blue'));
   nav.classList.toggle('gone', !nav.querySelector(':focus-visible') && covered());
 }
-/* 09:42 to 11:32, a minute at a time */
-const clock = $('.clock'), time = $$('#time i'), moments = $$('.moments .lead');
-let cp = 0, cgoal = 0;
-function tick(snap) {
-  const r = clock.getBoundingClientRect();
-  cgoal = calm ? 1 : clamp(-r.top / (r.height - H)); if (snap || calm) { cp = cgoal; minutes(); }
-}
-function minutes() {
-  const m = 582 + Math.round(clamp((cp - .16) / .56) * 110), hh = String(m / 60 | 0).padStart(2, 0), mm = String(m % 60).padStart(2, 0);
-  if (time[2].textContent !== mm) { time[0].textContent = hh; time[2].textContent = mm; }
-  if (!calm) moments.forEach((l, i) => l.classList.toggle('in', i === (cp > .66 ? 1 : 0)));
-}
+/* 11:32 is settled in the markup: labelled, static, no scroll-linked counting */
 /* The suppliers' door is the colour of the next room. It shuts as you leave, then widens into it */
 const supply = $('.supply'), frameEl = $('.door-wrap'), room = $('.room'), lock = $('.leaf svg'); let rp = 0, rgoal = 0;
 function enter(snap) {
@@ -183,7 +172,7 @@ function forge(snap) {
   const t = cut.getBoundingClientRect().top; kgoal = calm ? 1 : clamp(tall() ? (H * .76 - t) / kL : (H * .9 - t) / (H * .44));
   if (snap || calm) { kp = kgoal; mill(); }
 }
-function frame(snap) { scenes.forEach(s => s.draw(snap)); tick(snap); enter(snap); fill(); forge(snap); tone(); if (scenes[1].on) offer(); }
+function frame(snap) { scenes.forEach(s => s.draw(snap)); enter(snap); fill(); forge(snap); tone(); if (scenes[1].on) offer(); }
 function size() { W = document.documentElement.clientWidth; H = scenes[0].pin.clientHeight; if (!target) look = rest(); lay(); survey0(); plant(); perch(); frame(true); }
 addEventListener('scroll', () => {
   frame();
@@ -206,7 +195,6 @@ if (!calm) {
       dawn.eye = ease(clamp((w - 500) / 420)); dawn.beam = ease(clamp((w - 860) / 620)); if (scenes[0].on) scenes[0].render(); next = t + 2600;
     }
     if (Math.abs(rgoal - rp) > .0003) { rp += (rgoal - rp) * .17; pour(); }
-    if (Math.abs(cgoal - cp) > .0003) { cp += (cgoal - cp) * .17; minutes(); }
     if (Math.abs(kgoal - kp) > .0003) { kp += (kgoal - kp) * .13; mill(); }
     if (moved) tone();
     if (scenes.some(s => s.on)) {
